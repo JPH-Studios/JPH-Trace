@@ -1,0 +1,291 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Avenir Next", "Avenir", sans-serif;
+}
+
+.app {
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: #1c1814;
+  color: #efe6d6;
+}
+
+.theme-karte {
+  background: #d7c4a0;
+  color: #2a2118;
+}
+
+.theme-klar {
+  background: #e4e7e2;
+  color: #1b1e1b;
+}
+
+.theme-karte .settings-menu {
+  background: #d7c4a0;
+}
+
+.theme-klar .settings-menu {
+  background: #e4e7e2;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+
+.mark {
+  margin: 0;
+  font-size: 22px;
+}
+
+.sub {
+  margin: 2px 0 0;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  padding: 7px 11px;
+  cursor: pointer;
+}
+
+button.on {
+  border-color: currentColor;
+}
+
+.settings {
+  margin-left: auto;
+  position: relative;
+}
+
+.gear {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+}
+
+.settings-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 4;
+  min-width: 220px;
+  padding: 14px;
+  background: #1c1814;
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  display: grid;
+  gap: 8px;
+}
+
+.settings-menu p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.settings-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+main {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 400px;
+}
+
+.stage {
+  min-height: 0;
+  position: relative;
+}
+
+.stage canvas {
+  display: block;
+}
+
+.search {
+  position: relative;
+  min-width: 180px;
+}
+
+.search input {
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  padding: 7px 11px;
+}
+
+.search-list {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 5;
+  display: grid;
+  gap: 4px;
+  padding: 8px;
+  background: #1c1814;
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+}
+
+.theme-karte .search-list {
+  background: #d7c4a0;
+}
+
+.theme-klar .search-list {
+  background: #e4e7e2;
+}
+
+.search-list button {
+  text-align: left;
+}
+
+.sky {
+  position: absolute;
+  left: 18px;
+  bottom: 16px;
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+
+.sky button {
+  color: #f4f1ea;
+  border-color: #f4f1ea;
+  background: #07080c;
+}
+
+.sky-list {
+  display: grid;
+  gap: 6px;
+}
+
+.empty-stage,
+.help {
+  padding: 28px 22px;
+}
+
+.empty-stage p,
+.help p,
+.meta {
+  margin: 0 0 8px;
+  opacity: 0.75;
+}
+
+aside {
+  min-height: 0;
+  overflow: auto;
+  padding: 22px 20px;
+  border-left: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+h3 {
+  margin: 14px 0 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.note-block:first-of-type h3 {
+  margin-top: 0;
+}
+
+.actions {
+  display: grid;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.actions button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  text-align: left;
+}
+
+.actions span {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: Menlo, monospace;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.links {
+  margin: 12px 0 0;
+}
+
+.links p {
+  margin: 0 0 8px;
+  line-height: 1.5;
+}
+
+.links button {
+  margin: 0 6px 6px 0;
+  padding: 3px 8px;
+}
+
+.note {
+  margin-bottom: 16px;
+}
+
+.note p {
+  margin: 0 0 10px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.code {
+  max-height: 40vh;
+  overflow: auto;
+  padding-top: 12px;
+  border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+
+@media (max-width: 860px) {
+  main {
+    grid-template-columns: 1fr;
+    grid-template-rows: 58vh 1fr;
+  }
+}

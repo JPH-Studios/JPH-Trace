@@ -1,0 +1,62 @@
+{
+  "entry": "main.js",
+  "files": [
+    {
+      "path": "format.js",
+      "name": "format.js",
+      "ext": ".js"
+    },
+    {
+      "path": "main.js",
+      "name": "main.js",
+      "ext": ".js"
+    },
+    {
+      "path": "notes.md",
+      "name": "notes.md",
+      "ext": ".md"
+    },
+    {
+      "path": "prices.js",
+      "name": "prices.js",
+      "ext": ".js"
+    },
+    {
+      "path": "shop.js",
+      "name": "shop.js",
+      "ext": ".js"
+    },
+    {
+      "path": "stock.js",
+      "name": "stock.js",
+      "ext": ".js"
+    },
+    {
+      "path": "ui.js",
+      "name": "ui.js",
+      "ext": ".js"
+    }
+  ],
+  "edges": [
+    {
+      "from": "main.js",
+      "to": "ui.js"
+    },
+    {
+      "from": "main.js",
+      "to": "shop.js"
+    },
+    {
+      "from": "shop.js",
+      "to": "prices.js"
+    },
+    {
+      "from": "shop.js",
+      "to": "stock.js"
+    },
+    {
+      "from": "ui.js",
+      "to": "format.js"
+    }
+  ]
+}

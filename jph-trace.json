@@ -1,0 +1,99 @@
+{
+  "entry": "src/main.jsx",
+  "files": [
+    {
+      "path": "index.html",
+      "name": "index.html",
+      "ext": ".html"
+    },
+    {
+      "path": "package.json",
+      "name": "package.json",
+      "ext": ".json"
+    },
+    {
+      "path": "scan.mjs",
+      "name": "scan.mjs",
+      "ext": ".mjs"
+    },
+    {
+      "path": "scan.test.mjs",
+      "name": "scan.test.mjs",
+      "ext": ".mjs"
+    },
+    {
+      "path": "server.mjs",
+      "name": "server.mjs",
+      "ext": ".mjs"
+    },
+    {
+      "path": "src/App.jsx",
+      "name": "App.jsx",
+      "ext": ".jsx"
+    },
+    {
+      "path": "src/MapScene.jsx",
+      "name": "MapScene.jsx",
+      "ext": ".jsx"
+    },
+    {
+      "path": "src/layout.js",
+      "name": "layout.js",
+      "ext": ".js"
+    },
+    {
+      "path": "src/main.jsx",
+      "name": "main.jsx",
+      "ext": ".jsx"
+    },
+    {
+      "path": "src/planets.js",
+      "name": "planets.js",
+      "ext": ".js"
+    },
+    {
+      "path": "src/styles.css",
+      "name": "styles.css",
+      "ext": ".css"
+    },
+    {
+      "path": "vite.config.js",
+      "name": "vite.config.js",
+      "ext": ".js"
+    }
+  ],
+  "edges": [
+    {
+      "from": "scan.test.mjs",
+      "to": "scan.mjs"
+    },
+    {
+      "from": "server.mjs",
+      "to": "scan.mjs"
+    },
+    {
+      "from": "src/App.jsx",
+      "to": "src/MapScene.jsx"
+    },
+    {
+      "from": "src/MapScene.jsx",
+      "to": "src/layout.js"
+    },
+    {
+      "from": "src/MapScene.jsx",
+      "to": "src/planets.js"
+    },
+    {
+      "from": "src/layout.js",
+      "to": "src/planets.js"
+    },
+    {
+      "from": "src/main.jsx",
+      "to": "src/App.jsx"
+    },
+    {
+      "from": "src/main.jsx",
+      "to": "src/styles.css"
+    }
+  ]
+}
